@@ -1,0 +1,19 @@
+{
+  "name": "slot4",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "typescript": "~5.9.3",
+    "vite": "^7.2.4"
+  },
+  "dependencies": {
+    "@esotericsoftware/spine-pixi-v8": "^4.2.95",
+    "pixi.js": "^8.14.3"
+  }
+}
